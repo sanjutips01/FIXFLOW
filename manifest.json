@@ -1,0 +1,21 @@
+{
+  "name": "FixFlow",
+  "short_name": "FixFlow",
+  "description": "Your one-stop solution for home repairs. Instantly connect with verified plumbers, electricians, and appliance technicians.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0D61B6",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cg transform='scale(1.92)'%3E%3Ccircle cx='50' cy='50' r='50' fill='%232563EB'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M63.5 29H54.38C53.2 29 52.24 29.88 52.13 31.05L50.26 51.5H41.5V40.25C41.5 39.01 40.5 38 39.25 38H33.5C32.25 38 31.25 39.01 31.25 40.25V66.25C31.25 67.5 32.25 68.5 33.5 68.5H50.26C51.36 68.5 52.28 67.7 52.4 66.6L55.58 40.26L63.5 40.25C64.75 40.25 65.75 39.25 65.75 38V31.25C65.75 30 64.75 29 63.5 29Z' fill='white'/%3E%3Cpath d='M69 47.5L59.25 58.75L62.25 62.5L72 51.25L69 47.5Z' fill='%23F97316'/%3E%3C/g%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cg transform='scale(5.12)'%3E%3Ccircle cx='50' cy='50' r='50' fill='%232563EB'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M63.5 29H54.38C53.2 29 52.24 29.88 52.13 31.05L50.26 51.5H41.5V40.25C41.5 39.01 40.5 38 39.25 38H33.5C32.25 38 31.25 39.01 31.25 40.25V66.25C31.25 67.5 32.25 68.5 33.5 68.5H50.26C51.36 68.5 52.28 67.7 52.4 66.6L55.58 40.26L63.5 40.25C64.75 40.25 65.75 39.25 65.75 38V31.25C65.75 30 64.75 29 63.5 29Z' fill='white'/%3E%3Cpath d='M69 47.5L59.25 58.75L62.25 62.5L72 51.25L69 47.5Z' fill='%23F97316'/%3E%3C/g%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

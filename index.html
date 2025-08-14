@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Professional Meta Tags -->
+    <title>FixFlow - Service That Just Flows</title>
+    <meta name="description" content="FixFlow: Service that just flows. Instantly connect with verified plumbers, electricians, and appliance technicians in Gwalior." />
+    <meta name="theme-color" content="#0D61B6">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FixFlow - Service That Just Flows">
+    <meta property="og:description" content="Instantly connect with verified plumbers, electricians, and appliance technicians.">
+    
+    <!-- Favicon (inline SVG for self-containment) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%232563EB'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M63.5 29H54.38C53.2 29 52.24 29.88 52.13 31.05L50.26 51.5H41.5V40.25C41.5 39.01 40.5 38 39.25 38H33.5C32.25 38 31.25 39.01 31.25 40.25V66.25C31.25 67.5 32.25 68.5 33.5 68.5H50.26C51.36 68.5 52.28 67.7 52.4 66.6L55.58 40.26L63.5 40.25C64.75 40.25 65.75 39.25 65.75 38V31.25C65.75 30 64.75 29 63.5 29Z' fill='white'/%3E%3Cpath d='M69 47.5L59.25 58.75L62.25 62.5L72 51.25L69 47.5Z' fill='%23F97316'/%3E%3C/svg%3E">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+      #loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background-color: #f1f5f9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: opacity 0.5s ease-out;
+      }
+      .dark #loader {
+        background-color: #0f172a;
+      }
+      .loader-spinner {
+        width: 48px;
+        height: 48px;
+        border: 5px solid #94a3b8;
+        border-bottom-color: #3b82f6;
+        border-radius: 50%;
+        display: inline-block;
+        box-sizing: border-box;
+        animation: rotation 1s linear infinite;
+      }
+      @keyframes rotation {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #printable-bill, #printable-bill * {
+          visibility: visible;
+        }
+        #printable-bill {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+        }
+      }
+      @keyframes gradientAnimation {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      body {
+          --gradient-color-1: #e0f2fe;
+          --gradient-color-2: #eef2ff;
+          --gradient-color-3: #f8fafc;
+          --gradient-color-4: #dbeafe;
+          background: linear-gradient(-45deg, var(--gradient-color-1), var(--gradient-color-2), var(--gradient-color-3), var(--gradient-color-4));
+          background-size: 400% 400%;
+          animation: gradientAnimation 20s ease infinite;
+          background-attachment: fixed;
+      }
+      .dark body {
+          --gradient-color-1: #1e3a8a;
+          --gradient-color-2: #312e81;
+          --gradient-color-3: #0f172a;
+          --gradient-color-4: #172554;
+      }
+    </style>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              'fade-in-down': {
+                '0%': { opacity: '0', transform: 'translateY(-20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'fade-in-up': {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'bar-grow': {
+                  '0%': { transform: 'scaleY(0)' },
+                  '100%': { transform: 'scaleY(1)' },
+              },
+              'scale-in': {
+                  '0%': { opacity: '0', transform: 'scale(0.95)' },
+                  '100%': { opacity: '1', transform: 'scale(1)' },
+              }
+            },
+            animation: {
+              'fade-in': 'fade-in 0.5s ease-out forwards',
+              'fade-in-down': 'fade-in-down 0.6s ease-out forwards',
+              'fade-in-up': 'fade-in-up 0.6s ease-out forwards',
+              'bar-grow': 'bar-grow 0.7s ease-out forwards',
+              'scale-in': 'scale-in 0.3s ease-out forwards',
+            },
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.13.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="scroll-smooth text-slate-900 dark:text-slate-100 antialiased">
+    <div id="loader">
+      <div class="loader-spinner"></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
